@@ -36,9 +36,8 @@ a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
 .film{position:relative;aspect-ratio:5/4}
 .film img,.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 44%}
 .film::after{content:"";position:absolute;inset:auto 0 -1px;height:20%;background:linear-gradient(transparent,var(--sea))}
-.open-text{display:grid;gap:1rem 4rem;padding-block:1.75rem 3.25rem}
+.open-text{padding-block:1.75rem 3.25rem}
 .open h1{font-size:clamp(1.75rem,3.6vw,2.9rem)}
-.open-text p{color:var(--on-ink-2);font-size:clamp(1.125rem,1.4vw,1.25rem);max-width:30rem}
 
 /* The page for an address that does not exist: the front of the card. */
 .lost{min-height:100svh;background:var(--ink);display:grid;align-items:center}
@@ -86,7 +85,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.4rem 2.5rem;justify-content:space-
 }
 @media (min-width:52rem){
   .film{aspect-ratio:auto;height:min(56.25vw,80svh)}
-  .open-text{grid-template-columns:1.35fr 1fr;align-items:center;padding-block:1.25rem 3rem}
+  .open-text{padding-block:1.25rem 3rem}
   .item{grid-template-columns:1.25fr 1fr;gap:clamp(2.5rem,5vw,5rem);align-items:center}
   .item.flip{grid-template-columns:1fr 1.25fr}
   .item.flip .panel{order:2}
